@@ -78,3 +78,5 @@ Drupal User Password: JHNJKnjt5
 
 # Что дальше.
 После того, как вы развернули дев версию, вы можете начинать делать изменения в своем репозитории. Как только получите нужный результат и готовы внести вклад в основной код drupal.ru - вам надо сделать PR через интерфейс github на бранч drupalru/stage. Пожалуйста не посылайте PR на master. Все PR проверяются на STAGE бранче, перед запуском в продакшн.
+
+![Drupal.ru logo](https://raw.githubusercontent.com/DrupalRu/drupal.ru-logo/master/logos/blue_logo.png)
