@@ -41,6 +41,7 @@ git checkout issue-62
   Для этого шага вам надо:
   * GITHUB DIR - путь к содержимому репозитория. В моем случае это: /home/u12726/github/drupal.ru/
   * DOCROOT - путь к папке где будет лежать корень друпал сайта, к которому вы будете обращаться через веб. В моем случае это /home/u12726/domains/u12726.krypton2.vps-private.net/
+  * MySQL хост. Для моего хостинга это localhost
   * MySQL пользователь. Для моего хостинга это u12726_main
   * MySQL база данных. Для моего хостинга это u12726_main
   * MySQL пароль. Для моего хостинга это SaKXv7889
@@ -57,6 +58,7 @@ u12726@krypton2 ~/github/drupal.ru $ php scripts/install.drupalru.php
 This is install script to create dev environment for drupal.ru  code
 GITHUB DIR: /home/u12726/github/drupal.ru/
 DOCROOT: /home/u12726/domains/u12726.krypton2.vps-private.net/
+MySQL Host: localhost
 MySQL User: u12726_main
 MySQL DB: u12726_main
 MySQL Password: 5uHSaKXv
