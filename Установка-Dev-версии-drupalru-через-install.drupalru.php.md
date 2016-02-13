@@ -1,7 +1,6 @@
-# Требования к хостингу
+# Требования к окружению 
 _Необходима версия PHP 5.2 или выше._
-_Установленные и доступные к вызову: git, drush, wget_
-_SSH доступ._
+_Установленные и доступные к вызову: git, drush_
 
 # Пошаговая инструкция
 
@@ -18,62 +17,48 @@ from ‘stage’
 ```
   Жмем на него.
 
-## 3. Клонируем код на хостинг.
-  Для этого нам нужен SSH доступ на хостинг.
-  Заходим по SSH и в удобном для вас месте создаем папку github:
-
-```
-mkdir github
-cd github
-```
-  после этого можно клонировать вашу копию репозитория. ССылку для клонирования вы можете найти на странице вашего fork-а
-```
-git clone https://github.com/Gormartsen/drupal.ru.git
-```
-  переходим в директорию drupal.ru и сменяем бранч на ваш новый бранч (в моем случае issue-62):
-```
-cd drupal.ru
-git checkout issue-62
-```
-
-## 4. Разворачиваем копию сайта на основе репозитория.
+## 3. Разворачиваем копию сайта на основе репозитория.
 
   Для этого шага вам надо:
-  * GITHUB DIR - путь к содержимому репозитория. В моем случае это: /home/u12726/github/drupal.ru/
-  * DOCROOT - путь к папке где будет лежать корень друпал сайта, к которому вы будете обращаться через веб. В моем случае это /home/u12726/domains/u12726.krypton2.vps-private.net/
+  * GITHUB URL - URL вашего форка. Например: https://github.com/DrupalRu/drupal.ru
+  * Branch name - имя созданного вами бранча. Если вы не делали форк, а используете https://github.com/DrupalRu/drupal.ru - пишите stage
+  * DOCROOT - путь к папке где будет лежать корень друпал сайта, к которому вы будете обращаться через веб. В моем случае это /home/dev/domains/dev.drupal.ru/
   * MySQL хост. Для моего хостинга это localhost
-  * MySQL пользователь. Для моего хостинга это u12726_main
-  * MySQL база данных. Для моего хостинга это u12726_main
+  * MySQL пользователь. Для моего хостинга это dev_main
+  * MySQL база данных. Для моего хостинга это dev_main
   * MySQL пароль. Для моего хостинга это SaKXv7889
-  * Имя домена, для моего хостинга: u12726.krypton2.vps-private.net
+  * Имя домена,например : dev.drupal.ru
 
   Так же надо будет предоставить
   * Имя главного пользователя. Можно admin
   * Имейл для главного пользователя
   * Пароль для главного пользователя
 
-Запускаем скрипт инстала и вводим нужные значения:
+Скачиваем в любую директорию скрипт:
+`https://raw.githubusercontent.com/DrupalRu/drupal.ru/stage/scripts/install.drupalru.php`
+и запускаем его:
 ```
-u12726@krypton2 ~/github/drupal.ru $ php scripts/install.drupalru.php
+u12726@krypton2 ~ $ php install.drupalru.php
 This is install script to create dev environment for drupal.ru  code
-GITHUB DIR: /home/u12726/github/drupal.ru/
-DOCROOT: /home/u12726/domains/u12726.krypton2.vps-private.net/
+Provide url to your drupal.ru fork.
+Example:https://github.com/DrupalRu/drupal.ru
+: https://github.com/DrupalRu/drupal.ru
+Branch name: stage
+DOCROOT: /home/dev/domains/dev.drupal.ru/
 MySQL Host: localhost
-MySQL User: u12726_main
-MySQL DB: u12726_main
-MySQL Password: 5uHSaKXv
-Domain: u12726.krypton2.vps-private.net
-Drupal User name: admin
-Drupal User email: gor@me.com
-Drupal User Password: JHNJKnjt5
+MySQL User: dev_main
+MySQL DB: dev_main
+MySQL Password: SaKXv7889
+Domain: dev.drupal.ru
+Drupal User name: dev
+Drupal User email: dev@dev.drupal.ru
+Drupal User Password: dev
 ```
- Готовый результат разворачивания можно посмотреть тут: http://u12726.krypton2.vps-private.net/
+ Готовый результат разворачивания можно посмотреть тут: http://dev.drupal.ru
 
 
 # Известные баги:
 
- * настройки navbar сейчас не импортируются нормально. Нужно вручную пересохранить  fixed-top и “show xx time”
- * блоки пока что не выставляются как на оригинальном сайте. Будет отдельная доработка в этом направлении.
  * настройки bueditor нужно вручную загружать из файла: data/Drupal.ru.bueditor.txt через SITENAME:/admin/config/content/bueditor/import После добавления, надо назначить импортную версию как версия по умолчанию.
 
 # Что дальше.
