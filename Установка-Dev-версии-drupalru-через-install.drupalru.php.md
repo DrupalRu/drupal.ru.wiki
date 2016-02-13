@@ -41,8 +41,8 @@ from ‘stage’
 u12726@krypton2 ~ $ php install.drupalru.php
 This is install script to create dev environment for drupal.ru  code
 Provide url to your drupal.ru fork.
-Example:https://github.com/DrupalRu/drupal.ru
-: https://github.com/DrupalRu/drupal.ru
+Example:https://github.com/Gormartsen/drupal.ru
+: https://github.com/Gormartsen/drupal.ru
 Branch name: stage
 DOCROOT: /home/dev/domains/dev.drupal.ru/
 MySQL Host: localhost
