@@ -35,7 +35,9 @@ from ‘stage’
   * Пароль для главного пользователя
 
 Скачиваем в любую директорию скрипт:
+
 `https://raw.githubusercontent.com/DrupalRu/drupal.ru/stage/scripts/install.drupalru.php`
+
 и запускаем его:
 ```
 u12726@krypton2 ~ $ php install.drupalru.php
