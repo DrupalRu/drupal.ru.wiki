@@ -40,7 +40,7 @@ from ‘stage’
 
 и запускаем его:
 ```
-u12726@krypton2 ~ $ php install.drupalru.php
+~ $ php install.drupalru.php
 This is install script to create dev environment for drupal.ru  code
 Provide url to your drupal.ru fork.
 Example:https://github.com/Gormartsen/drupal.ru
