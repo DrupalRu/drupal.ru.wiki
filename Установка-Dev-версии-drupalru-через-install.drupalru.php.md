@@ -22,7 +22,7 @@ from ‘stage’
   Для этого шага вам надо:
   * GITHUB URL - URL вашего форка. Например: https://github.com/DrupalRu/drupal.ru
   * Branch name - имя созданного вами бранча. Если вы не делали форк, а используете https://github.com/DrupalRu/drupal.ru - пишите stage
-  * DOCROOT - путь к папке где будет лежать корень друпал сайта, к которому вы будете обращаться через веб. В моем случае это /home/dev/domains/dev.drupal.ru/
+  * Site directory - путь к папке где будет лежать корень друпал сайта, к которому вы будете обращаться через веб. В моем случае это /home/dev/domains/dev.drupal.ru/
   * MySQL хост. Для моего хостинга это localhost
   * MySQL пользователь. Для моего хостинга это dev_main
   * MySQL база данных. Для моего хостинга это dev_main
@@ -46,7 +46,7 @@ Provide url to your drupal.ru fork.
 Example:https://github.com/Gormartsen/drupal.ru
 : https://github.com/Gormartsen/drupal.ru
 Branch name: stage
-DOCROOT: /home/dev/domains/dev.drupal.ru/
+Site directory: /home/dev/domains/dev.drupal.ru/
 MySQL Host: localhost
 MySQL User: dev_main
 MySQL DB: dev_main
