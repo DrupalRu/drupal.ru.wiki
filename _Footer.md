@@ -1,3 +1,3 @@
 <p align="center">
-<img src="http://www.drupal.ru/sites/all/themes/local/alpha/logo-blue.png" width="48">
+<img src="http://www.drupal.ru//profiles/drupalru/themes/druru/img/logos/72.png" width="72">
 </p>
