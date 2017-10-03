@@ -1,3 +1,6 @@
+Requirements
+* drush 8
+
 ```sh
 REPO="git@github.com:mbaev/drupal.ru.git"
 SITE_PARENT="/var/www"
