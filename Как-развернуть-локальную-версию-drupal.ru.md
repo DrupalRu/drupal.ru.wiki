@@ -1,0 +1,44 @@
+```sh
+REPO="git@github.com:mbaev/drupal.ru.git"
+SITE_PARENT="/var/www"
+DB_NAME="drupal_loc"
+DB_USER="root"
+DB_PASS="111"
+
+#---- Processing ----#
+SITE="$SITE_PARENT/dru.loc"
+
+git clone "$REPO" "$SITE"
+
+printf "<?php
+\$aliases['loc'] = array(
+  'root' => '$SITE',
+  'uri' => 'dru.loc',
+);
+" >> ~/.drush/dru.aliases.drushrc.php
+
+mkdir "$SITE/sites/local"
+
+printf "<?php
+\$databases = array(
+  'default' => array(
+    'default' => array(
+      'database' => '$DB_NAME',
+      'username' => '$DB_USER',
+      'password' => '$DB_PASS',
+      'host'     => 'localhost',
+      'port'     => '',
+      'driver'   => 'mysql',
+      'prefix'   => '',
+    ),
+  ),
+);
+\$conf['temp_path'] = sys_get_temp_dir();
+" >> $SITE/sites/local/settings.php"
+
+printf "<?php
+\$sites['dru.loc'] = 'local';
+" >> $SITE/sites/local.sites.php
+
+sh "$SITE/profiles/drupalru/scripts/sync/sync-db.sh @dru.loc"
+```
