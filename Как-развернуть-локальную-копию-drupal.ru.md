@@ -1,6 +1,14 @@
-Requirements
-* drush 8
+## Необходимый софт
+* drush 7+
 
+## Коротко
+* Сделать форк
+* Скачать код
+`git clone git@github.com:<your username>/drupal.ru.git`
+* Скачать дамп и залить его в свою базу
+`http://drupal.ru/sites/default/files/drupalru-dump.sql.gz`
+
+## Настройка локального окружения _Alpha_
 ```sh
 REPO="git@github.com:mbaev/drupal.ru.git"
 SITE_PARENT="/var/www"
