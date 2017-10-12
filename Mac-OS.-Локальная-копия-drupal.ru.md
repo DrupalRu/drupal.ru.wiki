@@ -4,3 +4,7 @@
 * Качаем дамп отсюда
 `http://drupal.ru/sites/default/files/drupalru-dump.sql.gz`
 и заливаем его в свою базу любыми привычными способами
+
+Авторизация под админом: 
+* Login: `admin`
+* Password: `111`
