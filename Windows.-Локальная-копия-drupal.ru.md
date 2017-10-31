@@ -11,14 +11,40 @@
 
 
 # Проблемы
-1) При развёртывании сайта на OpenServer не будут прогружаться css и js, это связано с [временным каталогом](https://github.com/DrupalRu/drupal.ru/issues/770). В качестве решения нужно авторизоваться, зайти на страницу `admin/config/media/file-system`, стереть значение у "Временный каталог" и нажать кнопку "Сохранить"<br/>
-ИЛИ<br/>
-можно прописать в settings.php<br/>
-`$conf['file_temporary_path'] = '/путь/к/tmp';`<br/>
-`например $conf['file_temporary_path'] = 'c:/openserver/userdata/temp/';`
+1. При развёртывании сайта на OpenServer не будут подгружаться css и js, это связано с [временным каталогом](https://github.com/DrupalRu/drupal.ru/issues/770).
+Решения
+    * Дописать в свой settings.php:
+    ```php
+    $conf['file_temporary_path'] = sys_get_temp_dir();
+    ```
+    * Ручной способ исправления: нужно авторизоваться, зайти на страницу `admin/config/media/file-system`, стереть значение у "Временный каталог" и нажать кнопку "Сохранить".
+2. После развёртки вы не увидите логотипа и дефолтного аватара пользователя. В будущем это будет исправлено, а пока, для абсолютного соответствия локальной версии продакшену, необходимо скачать два файла:
+    * http://drupal.ru/sites/default/files/default-avatar.png
+    * http://drupal.ru/sites/default/files/logo_2.svg
 
-2) После развёртки вы не увидите логотипа и дефолтного аватара пользователя. В будущем это будет исправлено, а пока, для абсолютного соответствия локальной версии продакшену, необходимо скачать два файла:
-* http://drupal.ru/sites/default/files/default-avatar.png
-* http://drupal.ru/sites/default/files/logo_2.svg
+    и положить их в свою локальную папку `sites/default/files`.
 
-и положить их в свою локальную папку `sites/default/files`.
+# Дополнительные настройки
+Могут быть полезны в settings.php:
+```php
+// Выключение кэшироавния.
+$conf['cache']                  = FALSE;
+// Выключение кэширования блоков.
+$conf['block_cache']            = FALSE;
+// Установка времени жизни кэша в 0.
+$conf['cache_lifetime']         = 0;
+// Установка времени жизни кэшированных страниц в 0.
+$conf['page_cache_maximum_age'] = 0;
+// Выключение сжатия страниц.
+$conf['page_compression']       = FALSE;
+// Выключение агрегирования CSS.
+$conf['preprocess_css']         = FALSE;
+// Выключение агрегирования JS.
+$conf['preprocess_js']          = FALSE;
+
+// Debug.
+// Включение отображения всех ошибок.
+$conf['error_level']           = 2;
+// Выключение отладки темы в HTML.
+$conf['theme_debug']           = 0;
+```
