@@ -12,7 +12,9 @@
 
 # Проблемы
 1) При развёртывании сайта на OpenServer не будут прогружаться css и js, это связано с [временным каталогом](https://github.com/DrupalRu/drupal.ru/issues/770). В качестве решения нужно авторизоваться, зайти на страницу `admin/config/media/file-system`, стереть значение у "Временный каталог" и нажать кнопку "Сохранить"
+
 ИЛИ
+
 можно прописать в settings.php
 `$conf['file_temporary_path'] = '/путь/к/tmp';`
 `например $conf['file_temporary_path'] = 'c:/openserver/userdata/temp/';`
