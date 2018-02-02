@@ -10,6 +10,7 @@
   - [соответствие стандартам кодирования Drupal.org](#%D0%A1%D0%BE%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B8%D0%B5-%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%B0%D0%BC-%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-drupalorg)
   - [реализация спорных моментов](#%D0%A0%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D0%BF%D0%BE%D1%80%D0%BD%D1%8B%D1%85-%D0%BC%D0%BE%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2)
 - **[Отправка / Прием Pull Request'ов](#%D0%9E%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B0--%D0%9F%D1%80%D0%B8%D0%B5%D0%BC-pull-request%D0%BE%D0%B2)**
+  - [рекомендации по наименованию коммитов](#%D0%A0%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE-%D0%BD%D0%B0%D0%B8%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E-%D0%BA%D0%BE%D0%BC%D0%BC%D0%B8%D1%82%D0%BE%D0%B2)
   - [ответственные за прием PR](#%D0%9E%D1%82%D0%B2%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B7%D0%B0-%D0%BF%D1%80%D0%B8%D0%B5%D0%BC-pr)
   - [сроки рассмотрения Pull Request'ов](#c%D1%80%D0%BE%D0%BA%D0%B8-%D1%80%D0%B0%D1%81%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-pull-request%D0%BE%D0%B2)
   - [причины отказа / основания для отправки на доработку](#%D0%9F%D1%80%D0%B8%D1%87%D0%B8%D0%BD%D1%8B-%D0%BE%D1%82%D0%BA%D0%B0%D0%B7%D0%B0--%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B8-%D0%BD%D0%B0-%D0%B4%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D1%83)
@@ -73,6 +74,11 @@
 - Спорные моменты не вошедшие в текущие правила, можно решить с координаторами проекта.
 
 ## [[Отправка / Прием Pull Request'ов|https://github.com/DrupalRu/drupal.ru/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%B8-%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D1%8B-%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0-Drupal.ru/#%D0%9E%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B0--%D0%9F%D1%80%D0%B8%D0%B5%D0%BC-pull-request%D0%BE%D0%B2]]
+
+### [[Рекомендации по наименованию коммитов|https://github.com/DrupalRu/drupal.ru/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%B8-%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D1%8B-%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0-Drupal.ru/%D0%A0%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE-%D0%BD%D0%B0%D0%B8%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E-%D0%BA%D0%BE%D0%BC%D0%BC%D0%B8%D1%82%D0%BE%D0%B2]]
+- При наименовании коммитов следует придерживаться следующего шаблона: `issue #{id}: {title}`, где:
+  - `{id}` - ID (номер) Issue в рамках которого реализуется задача
+  - `{title}` - Заголовок Issue в рамках которого реализуется задача
 
 ### [[Ответственные за прием PR|https://github.com/DrupalRu/drupal.ru/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%B8-%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D1%8B-%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0-Drupal.ru/#%D0%9E%D1%82%D0%B2%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B7%D0%B0-%D0%BF%D1%80%D0%B8%D0%B5%D0%BC-pr]]
 - Прием и принятие Pull Request'ов осуществляется группой тимлидов проекта.
