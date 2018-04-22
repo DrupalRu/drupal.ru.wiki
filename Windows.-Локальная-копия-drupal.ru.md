@@ -1,6 +1,13 @@
 ## Системные требования к ПО
 * PHP версии не ниже 5.4, т.к. в коде используется сокращенная форма массивов: ['i am array']
 * MySQL с поддержкой utf8mb4 ([подробности](https://www.drupal.org/node/2754539))
+Минимальная версия Mysql 5.5. Для mysql 5.5, 5.6 и соответствующих им веток percona и mariadb, должен быть включён innodb_large_prefix. Для этого надо добавить в конфиг:
+```
+[mysqld]
+innodb_large_prefix=on
+innodb_file_format=barracuda
+innodb_file_per_table
+```
 
 ***
 
