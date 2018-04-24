@@ -6,7 +6,7 @@
 [mysqld]
 innodb_large_prefix=on
 innodb_file_format=barracuda
-innodb_file_per_table
+innodb_file_per_table=1
 ```
 
 ***
