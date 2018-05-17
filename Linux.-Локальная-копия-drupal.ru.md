@@ -6,7 +6,7 @@
 Минимальная версия Mysql 5.5. Для mysql 5.5, 5.6 и соответствующих им веток percona и mariadb, должен быть включён innodb_large_prefix. Для этого надо добавить в конфиг:
 ```
 [mysqld]
-innodb_large_prefix=on
+innodb_large_prefix=1
 innodb_file_format=barracuda
 innodb_file_per_table
 ```
