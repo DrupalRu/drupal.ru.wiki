@@ -1,3 +1,8 @@
+### Требования
+
+1. npm — менеджер пакетов, входящий в состав Node.js
+2. gulp — должен быть установлен глобально `npm install gulp-cli -g`
+
 ### Настройка
 
 В файле `profiles/drupalru/themes/druru/gulpfile.js` меняем параметр `proxy: 'http://drupalru.lndo.site'` на адрес установленной локальной копии сайта.
